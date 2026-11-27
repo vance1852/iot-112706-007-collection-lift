@@ -1,0 +1,26 @@
+{"cursor": 1, "at": 0, "source": "s1", "kind": "dock", "fields": {"station": "s1", "bin": "b1", "effective_s": 0, "present": true}}
+{"cursor": 2, "at": 0, "source": "s2", "kind": "dock", "fields": {"station": "s2", "bin": "b3", "effective_s": 0, "present": true}}
+{"cursor": 3, "at": 0, "source": "s3", "kind": "dock", "fields": {"station": "s3", "bin": "b4", "effective_s": 0, "present": true}}
+{"cursor": 4, "at": 12, "source": "b1", "kind": "depth", "fields": {"bin": "b1", "boot": "B", "seq": 1, "sample_s": 12, "distance_mm": 110, "lid": "shut"}}
+{"cursor": 5, "at": 13, "source": "b3", "kind": "depth", "fields": {"bin": "b3", "boot": "C", "seq": 4, "sample_s": 13, "distance_mm": 90, "lid": "shut"}}
+{"cursor": 6, "at": 14, "source": "b4", "kind": "depth", "fields": {"bin": "b4", "boot": "D", "seq": 9, "sample_s": 14, "distance_mm": 98, "lid": "shut"}}
+{"cursor": 7, "at": 21, "source": "crew", "kind": "estimate", "fields": {"bin": "b1", "load_range_kg": [160, 210], "measured_s": 21}}
+{"cursor": 8, "at": 22, "source": "dispatch", "kind": "route", "fields": {"ref": "r1", "station": "s1", "truck": "t1", "due_s": 600, "state": "assigned"}}
+{"cursor": 9, "at": 35, "source": "dispatch", "kind": "route", "fields": {"ref": "r3", "station": "s3", "truck": "t1", "due_s": 890, "state": "assigned"}}
+{"cursor": 10, "at": 39, "source": "crew", "kind": "estimate", "fields": {"bin": "b4", "load_range_kg": [55, 120], "measured_s": 39}}
+{"cursor": 11, "at": 102, "source": "t1", "kind": "lift", "fields": {"truck": "t1", "ref": "l1", "station": "s1", "bin": "b1", "stage": "grabbed", "at_s": 101}}
+{"cursor": 12, "at": 117, "source": "b1", "kind": "depth", "fields": {"bin": "b1", "boot": "B", "seq": 2, "sample_s": 115, "distance_mm": 980, "lid": "open"}}
+{"cursor": 13, "at": 130, "source": "s1", "kind": "dock", "fields": {"station": "s1", "bin": "b1", "effective_s": 113, "present": false}}
+{"cursor": 14, "at": 130, "source": "s1", "kind": "dock", "fields": {"station": "s1", "bin": "b2", "effective_s": 114, "present": true}}
+{"cursor": 15, "at": 135, "source": "b2", "kind": "depth", "fields": {"bin": "b2", "boot": "F", "seq": 1, "sample_s": 135, "distance_mm": 80, "lid": "shut"}}
+{"cursor": 16, "at": 151, "source": "crew", "kind": "estimate", "fields": {"bin": "b3", "load_range_kg": [115, 160], "measured_s": 151}}
+{"cursor": 17, "at": 169, "source": "crew", "kind": "estimate", "fields": {"bin": "b2", "load_range_kg": [100, 165], "measured_s": 169}}
+{"cursor": 18, "at": 170, "source": "t1", "kind": "lift", "fields": {"truck": "t1", "ref": "l3", "station": "s3", "bin": "b4", "stage": "grabbed", "at_s": 168}}
+{"cursor": 19, "at": 192, "source": "dispatch", "kind": "route", "fields": {"ref": "r2", "station": "s2", "truck": "t2", "due_s": 490, "state": "assigned"}}
+{"cursor": 20, "at": 203, "source": "dispatch", "kind": "route", "fields": {"ref": "r4", "station": "s1", "truck": "t2", "due_s": 600, "state": "assigned"}}
+{"cursor": 21, "at": 224, "source": "t1", "kind": "weight", "fields": {"truck": "t1", "refs": ["l1", "l3"], "net_range_kg": [285, 305], "at_s": 219}}
+{"cursor": 22, "at": 227, "source": "t2", "kind": "lift", "fields": {"truck": "t2", "ref": "check-old", "station": "s1", "bin": "b1", "stage": "grabbed", "at_s": 104}}
+{"cursor": 23, "at": 229, "source": "t1", "kind": "lift", "fields": {"truck": "t1", "ref": "l1", "station": "s1", "bin": "b1", "stage": "dumped", "at_s": 111}}
+{"cursor": 24, "at": 231, "source": "t1", "kind": "lift", "fields": {"truck": "t1", "ref": "l3", "station": "s3", "bin": "b4", "stage": "dumped", "at_s": 211}}
+{"cursor": 25, "at": 260, "source": "t2", "kind": "lift", "fields": {"truck": "t2", "ref": "l4", "station": "s1", "bin": "b2", "stage": "grabbed", "at_s": 257}}
+{"cursor": 26, "at": 266, "source": "t1", "kind": "lift", "fields": {"truck": "t1", "ref": "l1", "station": "s1", "bin": "b1", "stage": "dumped", "at_s": 111}}

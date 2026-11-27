@@ -1,0 +1,72 @@
+{
+  "id": "sanitation-n4",
+  "stations": {
+    "s1": {
+      "tile": "outer",
+      "due_s": 600
+    },
+    "s2": {
+      "tile": "inner",
+      "due_s": 490
+    },
+    "s3": {
+      "tile": "outer",
+      "due_s": 890
+    }
+  },
+  "bins": {
+    "b1": {
+      "type": "dry",
+      "inside_mm": 1000,
+      "full_ratio": 0.82
+    },
+    "b2": {
+      "type": "dry",
+      "inside_mm": 1000,
+      "full_ratio": 0.82
+    },
+    "b3": {
+      "type": "wet",
+      "inside_mm": 800,
+      "full_ratio": 0.77
+    },
+    "b4": {
+      "type": "dry",
+      "inside_mm": 1000,
+      "full_ratio": 0.82
+    }
+  },
+  "trucks": {
+    "t1": {
+      "types": [
+        "dry"
+      ],
+      "capacity_kg": 660,
+      "initial_kg": [
+        330,
+        365
+      ],
+      "route_minutes": {
+        "s1": 1,
+        "s2": 2,
+        "s3": 3
+      }
+    },
+    "t2": {
+      "types": [
+        "dry",
+        "wet"
+      ],
+      "capacity_kg": 550,
+      "initial_kg": [
+        250,
+        290
+      ],
+      "route_minutes": {
+        "s1": 1,
+        "s2": 3,
+        "s3": 2
+      }
+    }
+  }
+}
